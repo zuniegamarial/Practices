@@ -1,0 +1,19 @@
+h1 {
+    font-family: monospace;
+    color: black;
+}
+
+h1.greetings {
+    color: green;
+}
+
+.overline-text {
+    text-decoration-line: overline;
+}
+.LoremText2 {
+    background-color: chocolate;
+}
+.LoremText1 {
+    background-color: burlywood;
+}
+
